@@ -84,6 +84,11 @@ Type Hints
 * https://mypy.readthedocs.io/en/stable/index.html
 * https://www.python.org/dev/peps/pep-0484/
 
+Logging
+-------
+* https://realpython.com/python-logging/
+* https://docs.python.org/3.8/howto/logging-cookbook.html
+
 
 Code Design
 ===========
@@ -115,6 +120,11 @@ Jupyter Notebook Web UI
 -----------------------
 * https://gke.mybinder.org/
 * https://jupyter.org/
+
+Progress Bar
+++++++++++++
+* https://tqdm.github.io/
+* https://tqdm.github.io/docs/shortcuts/
 
 Libraries
 ---------
