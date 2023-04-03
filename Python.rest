@@ -187,6 +187,8 @@ Machine Learning
 * https://medium.com/analytics-vidhya/folder-structure-for-machine-learning-projects-a7e451a8caaa
 * https://towardsdatascience.com/structuring-machine-learning-projects-be473775a1b6
 * https://drivendata.github.io/cookiecutter-data-science/
+* https://blog.nillsf.com/index.php/2020/05/23/confusion-matrix-accuracy-recall-precision-false-positive-rate-and-f-scores-explained/
+* https://glassboxmedicine.com/2019/02/17/measuring-performance-the-confusion-matrix/
 
 
 Graphical User Interface
