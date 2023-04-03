@@ -116,6 +116,10 @@ Python Package
 Data Science
 ============
 
+Jupyter Extensions
+------------------
+* https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html
+
 Jupyter Notebook Web UI
 -----------------------
 * https://gke.mybinder.org/
@@ -171,6 +175,18 @@ Big Data
 * https://www.datacamp.com/community/tutorials/apache-spark-python
 * https://www.guru99.com/apache-nifi-tutorial.html
 * https://www.confluent.io/blog/avro-kafka-data/
+
+Natural Language Processing
+---------------------------
+* https://spacy.io/
+
+Machine Learning
+----------------
+* https://huggingface.co/docs/transformers/index
+* https://www.altexsoft.com/blog/datascience/machine-learning-project-structure-stages-roles-and-tools/
+* https://medium.com/analytics-vidhya/folder-structure-for-machine-learning-projects-a7e451a8caaa
+* https://towardsdatascience.com/structuring-machine-learning-projects-be473775a1b6
+* https://drivendata.github.io/cookiecutter-data-science/
 
 
 Graphical User Interface
