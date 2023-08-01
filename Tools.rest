@@ -9,6 +9,13 @@ Downloads
 * `7-Zip <https://www.7-zip.org/>`_
 
 
+Screensavers
+------------
+* https://amazonfiretv.blog/all-182-screensavers-on-your-amazon-fire-tv-and-their-locations-photos-71e9f756067f
+* https://unsplash.com/
+* https://www.hdwallpapers.net/
+
+
 Visual Studio Code
 ==================
 * https://code.visualstudio.com/
