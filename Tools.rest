@@ -19,18 +19,11 @@ Screensavers
 Visual Studio Code
 ==================
 * https://code.visualstudio.com/
-
-Extensions
-----------
-* EditorConfig for VS Code
-* GitHub
-* Excel Viewer
-* Python
-* Jupyter
-* Notepad++
-* HTML CSS Support
-* ESLint
-
+* https://code.visualstudio.com/docs/python/linting
+* https://black.readthedocs.io/en/stable/usage_and_configuration/the_basics.html
+* https://stackoverflow.com/questions/54160207/using-flake8-in-vscode
+* https://pycqa.github.io/isort/docs/configuration/config_files/
+* https://realpython.com/python-code-quality/
 
 Command Line
 ============
