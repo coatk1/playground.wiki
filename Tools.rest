@@ -174,8 +174,14 @@ Draw.io
 * https://support.draw.io/display/DO/Draw.io+Online+User+Manual
 
 
+WinSCP
+======
+* https://winscp.net/eng/docs/ui_pref_file_colors
+
+
 File Types
 ==========
+* https://www.computerhope.com/issues/ch001789.htm
 
 reStructuredText
 ----------------
