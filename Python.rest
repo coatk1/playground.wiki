@@ -29,6 +29,8 @@ Conda
 +++++
 * https://docs.conda.io/projects/conda/en/latest/index.html
 * https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
+* https://www.anaconda.com/blog/understanding-and-improving-condas-performance
+* https://docs.conda.io/projects/conda/en/latest/user-guide/concepts/conda-performance.html
 
 Conda-Build
 +++++++++++
@@ -99,8 +101,23 @@ Code Design
 
 Workflow
 ========
+
+Data Science
+------------
+* https://www.datascience-pm.com/crisp-dm-2/
+* https://www.datascience-pm.com/data-science-workflow/
+* https://www.datascience-pm.com/data-science-methodologies/
+* https://www.kdnuggets.com/2020/07/laymans-guide-data-science-workflow.html
+* https://towardsdatascience.com/data-science-workflows-notebook-to-production-26afc13442bb
+
+Testing
+-------
 * https://en.wikipedia.org/wiki/Test-driven_development
 * https://blog.testlodge.com/tdd-vs-bdd/
+
+Hardware
+--------
+* https://www.analyticsvidhya.com/blog/2021/06/13-important-requirements-of-a-laptop-for-data-science-tasks/
 
 
 Python Package
@@ -112,21 +129,28 @@ Python Package
 * https://pypi.org/pypi?%3Aaction=list_classifiers
 * https://github.com/audreyr/cookiecutter-pypackage
 
+Resources
+---------
+* https://stackoverflow.com/questions/34478398/import-local-function-from-a-module-housed-in-another-directory-with-relative-im
+
 
 Data Science
 ============
 
+Jupyter
+-------
+
 Jupyter Extensions
-------------------
+++++++++++++++++++
 * https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/install.html
 
 Jupyter Notebook Web UI
------------------------
++++++++++++++++++++++++
 * https://gke.mybinder.org/
 * https://jupyter.org/
 
 Progress Bar
-++++++++++++
+^^^^^^^^^^^^
 * https://tqdm.github.io/
 * https://tqdm.github.io/docs/shortcuts/
 
@@ -150,6 +174,12 @@ Finance
 * https://numpy.org/doc/1.18/reference/routines.financial.html
 * https://numpy.org/numpy-financial/latest/
 
+Xlsxwriter
+++++++++++
+* https://xlsxwriter.readthedocs.io/example_pandas_autofilter.html
+* https://stackoverflow.com/questions/61020313/is-there-a-way-to-add-autofilter-to-all-columns-using-xlsxwriter-without-specify
+* https://stackoverflow.com/questions/48519337/how-to-freeze-the-top-row-and-the-first-column-using-xlsxwriter
+
 Tutorials
 ---------
 * https://www.datacamp.com/
@@ -161,6 +191,11 @@ Intro
 * https://www.analyticsvidhya.com/blog/2016/01/complete-tutorial-learn-data-science-python-scratch-2/
 * https://realpython.com/python-data-cleaning-numpy-pandas/
 * https://towardsdatascience.com/data-wrangling-with-pandas-5b0be151df4e
+
+Statistics
+----------
+* https://web.mit.edu/~csvoss/Public/usabo/stats_handout.pdf
+* https://stanford.edu/~shervine/teaching/cme-106/cheatsheet-statistics
 
 Data Engineer
 -------------
@@ -178,7 +213,8 @@ Big Data
 
 Natural Language Processing
 ---------------------------
-* https://spacy.io/
+* https://spacy.io/usage/spacy-101
+* https://realpython.com/natural-language-processing-spacy-python/
 
 Machine Learning
 ----------------
@@ -187,8 +223,17 @@ Machine Learning
 * https://medium.com/analytics-vidhya/folder-structure-for-machine-learning-projects-a7e451a8caaa
 * https://towardsdatascience.com/structuring-machine-learning-projects-be473775a1b6
 * https://drivendata.github.io/cookiecutter-data-science/
+* https://www.altexsoft.com/blog/datascience/how-to-organize-data-labeling-for-machine-learning-approaches-and-tools/
 * https://blog.nillsf.com/index.php/2020/05/23/confusion-matrix-accuracy-recall-precision-false-positive-rate-and-f-scores-explained/
 * https://glassboxmedicine.com/2019/02/17/measuring-performance-the-confusion-matrix/
+* https://postindustria.com/how-much-data-is-required-for-machine-learning/
+
+Resources
++++++++++
+* https://developers.google.com/machine-learning/glossary
+* https://www.datacamp.com/cheat-sheet/machine-learning-cheat-sheet
+* https://towardsdatascience.com/5-minutes-cheat-sheet-explaining-all-machine-learning-models-3fea1cf96f05
+* https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks
 
 
 Graphical User Interface
