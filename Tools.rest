@@ -2,12 +2,6 @@
 
 Downloads
 =========
-* `Miniconda <https://docs.conda.io/en/latest/miniconda.html>`_
-* `GitHub <https://github.com/>`__
-* `Notepad++ <https://notepad-plus-plus.org/downloads/>`_
-* `Tableau <https://public.tableau.com/en-us/s/>`_
-* `7-Zip <https://www.7-zip.org/>`_
-
 
 Screensavers
 ------------
@@ -103,17 +97,39 @@ SSH Keys
 
 Other
 +++++
-* https://coderwall.com/p/7smjkq/multiple-ssh-keys-for-different-accounts-on-github-or-gitlab
 * https://docs.github.com/en/github/authenticating-to-github/error-permission-denied-publickey
+* https://stackoverflow.com/questions/17846529/could-not-open-a-connection-to-your-authentication-agent
+* https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement
+
+Multiple Accounts
+^^^^^^^^^^^^^^^^^
+* https://coderwall.com/p/7smjkq/multiple-ssh-keys-for-different-accounts-on-github-or-gitlab
 * https://medium.com/@xiaolishen/use-multiple-ssh-keys-for-different-github-accounts-on-the-same-computer-7d7103ca8693
 * https://stackoverflow.com/questions/3225862/multiple-github-accounts-ssh-config
 * https://gist.github.com/alejandro-martin/aabe88cf15871121e076f66b65306610
-* https://stackoverflow.com/questions/17846529/could-not-open-a-connection-to-your-authentication-agent
-* https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement
+* https://www.cluemediator.com/multiple-ssh-keys-for-different-github-accounts
+* https://www.freecodecamp.org/news/manage-multiple-github-accounts-the-ssh-way-2dadc30ccaca/
+
+Hub
+---
+* https://hub.github.com/hub-api.1.html
 
 Resources
 ---------
 * https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+* https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+* https://learn.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance?view=azure-devops
+
+
+GitLab
+======
+* https://docs.gitlab.com/ee/ci/ci_cd_for_external_repos/github_integration.html#connect-manually
+* https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html
+* https://docs.gitlab.com/ee/ci/triggers/index.html#configure-cicd-jobs-to-run-in-triggered-pipelines
+* https://docs.gitlab.com/ee/api/projects.html#start-the-pull-mirroring-process-for-a-project
+* https://docs.gitlab.com/ee/user/project/repository/mirror/pull.html
+* https://docs.gitlab.com/ee/user/project/repository/mirror/troubleshooting.html
+* https://docs.gitlab.com/ee/user/project/repository/mirror/index.html#authentication-methods-for-mirrors
 
 
 DevOps
