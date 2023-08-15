@@ -32,3 +32,8 @@ Resources
 * https://resources.infosecinstitute.com/
 * https://www.offensive-security.com/
 * https://www.microsoft.com/en-us/msrc/bounty?rtc=1
+* https://attack.mitre.org/
+* https://simpleprogrammer.com/python-programming-for-cybersecurity/
+* https://www.hackingloops.com/python-libraries-for-cybersecurity-development/
+* https://www.tutorialspoint.com/python_digital_forensics/index.htm
+* https://www.tutorialspoint.com/python_forensics/index.htm
