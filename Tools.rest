@@ -1,5 +1,9 @@
 .. contents::
 
+Resources
+=========
+* https://downdetector.com/
+
 Downloads
 =========
 
