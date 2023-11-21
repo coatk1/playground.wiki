@@ -180,6 +180,10 @@ Xlsxwriter
 * https://stackoverflow.com/questions/61020313/is-there-a-way-to-add-autofilter-to-all-columns-using-xlsxwriter-without-specify
 * https://stackoverflow.com/questions/48519337/how-to-freeze-the-top-row-and-the-first-column-using-xlsxwriter
 
+Data Cleaning
+-------------
+* https://stackoverflow.com/questions/62426331/i-have-a-problem-removing-duplicates-from-a-list
+
 Tutorials
 ---------
 * https://www.datacamp.com/
@@ -323,6 +327,7 @@ PyTest
 * https://docs.pytest.org/en/latest/example/simple.html
 * https://www.tutorialspoint.com/pytest/pytest_conftest_py.htm
 * https://gist.github.com/peterhurford/09f7dcda0ab04b95c026c60fa49c2a68
+
 
 Regular Expressions
 ===================
