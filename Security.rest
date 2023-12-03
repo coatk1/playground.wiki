@@ -24,6 +24,7 @@ Tools
 * https://hackertarget.com/vulnerability-scanner/
 * https://hackertarget.com/ip-tools/
 * https://hackertarget.com/research/
+* https://lookup.icann.org/en
 
 Resources
 =========
