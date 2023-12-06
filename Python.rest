@@ -153,6 +153,7 @@ Progress Bar
 ^^^^^^^^^^^^
 * https://tqdm.github.io/
 * https://tqdm.github.io/docs/shortcuts/
+* https://medium.com/@harshit4084/track-your-loop-using-tqdm-7-ways-progress-bars-in-python-make-things-easier-fcbbb9233f24
 
 Libraries
 ---------
