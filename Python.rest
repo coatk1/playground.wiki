@@ -114,6 +114,7 @@ Testing
 -------
 * https://en.wikipedia.org/wiki/Test-driven_development
 * https://blog.testlodge.com/tdd-vs-bdd/
+* https://sophiamyang.github.io/DS/basics/testing_for_data_scientists/testing_for_data_scientists.html
 
 Hardware
 --------
@@ -220,10 +221,16 @@ Natural Language Processing
 ---------------------------
 * https://spacy.io/usage/spacy-101
 * https://realpython.com/natural-language-processing-spacy-python/
+* https://www.analyticsvidhya.com/blog/2021/06/part-5-step-by-step-guide-to-master-nlp-text-vectorization-approaches/
+* https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html
+* https://sadedegel.medium.com/what-is-nlp-nlp-applications-and-hierarchy-d31b0daf6c6e
 
 Machine Learning
 ----------------
+* https://huggingface.co/
 * https://huggingface.co/docs/transformers/index
+* https://scikit-learn.org/stable/user_guide.html
+* https://scikit-learn.org/stable/modules/classes.html
 * https://www.altexsoft.com/blog/datascience/machine-learning-project-structure-stages-roles-and-tools/
 * https://medium.com/analytics-vidhya/folder-structure-for-machine-learning-projects-a7e451a8caaa
 * https://towardsdatascience.com/structuring-machine-learning-projects-be473775a1b6
@@ -232,6 +239,29 @@ Machine Learning
 * https://blog.nillsf.com/index.php/2020/05/23/confusion-matrix-accuracy-recall-precision-false-positive-rate-and-f-scores-explained/
 * https://glassboxmedicine.com/2019/02/17/measuring-performance-the-confusion-matrix/
 * https://postindustria.com/how-much-data-is-required-for-machine-learning/
+* https://www.hopsworks.ai/post/feature-types-for-machine-learning
+* https://www.kaggle.com/code/tanyadayanand/sentence-transformer-cosine-similaritybeginner
+* https://stackoverflow.com/questions/53135709/calculate-cosine-similarity-matrix-without-scipy-sklearn-metrics-pairwise
+* https://medium.com/captech-corner/semantic-search-with-deep-learning-and-python-3062b101a953
+* https://www.sbert.net/examples/applications/semantic-search/README.html
+* https://towardsdatascience.com/end-to-end-topic-modeling-in-python-latent-dirichlet-allocation-lda-35ce4ed6b3e0
+* https://www.datacamp.com/tutorial/principal-component-analysis-in-python
+
+Features
+++++++++
+* https://scikit-learn.org/stable/modules/feature_extraction.html
+* https://huggingface.co/learn/nlp-course/chapter5/6?fw=tf#creating-text-embeddings
+* https://www.hopsworks.ai/dictionary/feature-vector
+* https://txt.cohere.com/text-embeddings/
+* https://www.freecodecamp.org/news/feature-engineering-and-feature-selection-for-beginners/
+* https://huggingface.co/docs/transformers/model_doc/bert#transformers.BertForSequenceClassification.forward.example-2
+* https://towardsdatascience.com/document-embedding-techniques-fed3e7a6a25d
+* https://www.geeksforgeeks.org/feature-encoding-techniques-machine-learning/
+* https://www.geeksforgeeks.org/one-hot-encoding-in-nlp/
+
+Hyper Parameter Tuning
+++++++++++++++++++++++
+* https://www.analyticsvidhya.com/blog/2020/09/alternative-hyperparameter-optimization-technique-you-need-to-know-hyperopt/
 
 Resources
 +++++++++
@@ -239,6 +269,10 @@ Resources
 * https://www.datacamp.com/cheat-sheet/machine-learning-cheat-sheet
 * https://towardsdatascience.com/5-minutes-cheat-sheet-explaining-all-machine-learning-models-3fea1cf96f05
 * https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks
+
+Visualization
+-------------
+* https://stackoverflow.com/questions/33282368/plotting-a-2d-heatmap
 
 
 Graphical User Interface
@@ -317,6 +351,7 @@ SQLAlchemy
 SQLite
 ------
 * https://sqlite.org/docs.html
+* https://docs.python.org/3/library/sqlite3.html#how-to-guides
 
 
 PyTest
@@ -335,3 +370,9 @@ Regular Expressions
 * https://regex101.com/
 * https://www.w3schools.com/python/python_regex.asp
 * https://www.tutorialspoint.com/python/python_reg_expressions.htm
+* https://github.com/ermanh/trieregex
+
+
+Extras
+======
+* https://www.geeksforgeeks.org/python-difference-in-keys-of-two-dictionaries/
